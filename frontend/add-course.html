@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Add course | College Admin</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body data-page="add-course">
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand" href="students.html"><span class="brand-mark">C</span> Campus Admin</a>
+      <p class="nav-label">Directory</p>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a class="nav-link" href="students.html"><span class="nav-icon">▦</span>All students</a>
+        <a class="nav-link" href="faculty.html"><span class="nav-icon">♙</span>All faculty</a>
+        <a class="nav-link" href="add-student.html"><span class="nav-icon">＋</span>Add student</a>
+        <a class="nav-link" href="add-faculty.html"><span class="nav-icon">＋</span>Add faculty</a>
+        <a class="nav-link" href="courses.html"><span class="nav-icon">▤</span>Courses</a>
+        <a class="nav-link" aria-current="page" href="add-course.html"><span class="nav-icon">＋</span>Add course</a>
+      </nav>
+      <div class="sidebar-note"><strong>Course catalog</strong>Create courses and manage faculty and student assignments.</div>
+    </aside>
+    <div class="main-area">
+      <header class="topbar"><div class="breadcrumb"><a href="courses.html">Courses</a> <span aria-hidden="true">/</span> <strong>Add course</strong></div><div class="profile"><span class="profile-avatar">CA</span><span>Administrator</span></div></header>
+      <main class="content">
+        <div class="page-heading"><div><p class="eyebrow">Academic catalog</p><h1>Add course</h1><p class="subtitle">Create a course before assigning it to students or faculty.</p></div></div>
+        <div id="notice" class="notice" role="status" aria-live="polite"></div>
+        <section class="panel form-panel">
+          <h2 class="form-section-title">Course information</h2>
+          <p class="form-section-copy">Fields marked with <span class="required-mark">*</span> are required.</p>
+          <form id="courseForm">
+            <div class="form-grid">
+              <label class="field"><span class="field-label">Course code <span class="required-mark">*</span></span><input class="field-input" name="courseCode" required maxlength="30" autocomplete="off"></label>
+              <label class="field"><span class="field-label">Course name <span class="required-mark">*</span></span><input class="field-input" name="name" required maxlength="120"></label>
+              <label class="field field-full"><span class="field-label">Department <span class="required-mark">*</span></span><input class="field-input" name="department" required maxlength="120"></label>
+            </div>
+            <div class="form-actions"><a class="button button-secondary" href="courses.html">Cancel</a><button class="button" type="submit">Add course</button></div>
+          </form>
+        </section>
+      </main>
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Add faculty | College Admin</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body data-page="add-faculty">
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand" href="students.html"><span class="brand-mark">C</span> Campus Admin</a>
+      <p class="nav-label">Directory</p>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a class="nav-link" href="students.html"><span class="nav-icon">▦</span>All students</a>
+        <a class="nav-link" href="faculty.html"><span class="nav-icon">♙</span>All faculty</a>
+        <a class="nav-link" href="add-student.html"><span class="nav-icon">＋</span>Add student</a>
+        <a class="nav-link" aria-current="page" href="add-faculty.html"><span class="nav-icon">＋</span>Add faculty</a>
+        <a class="nav-link" href="courses.html"><span class="nav-icon">▤</span>Courses</a>
+        <a class="nav-link" href="add-course.html"><span class="nav-icon">＋</span>Add course</a>
+      </nav>
+      <div class="sidebar-note"><strong>College administration</strong>Manage student and faculty records from one place.</div>
+    </aside>
+    <div class="main-area">
+      <header class="topbar"><div class="breadcrumb"><a href="faculty.html">Faculty</a> <span aria-hidden="true">/</span> <strong>Add faculty</strong></div><div class="profile"><span class="profile-avatar">CA</span><span>Administrator</span></div></header>
+      <main class="content">
+        <div class="page-heading"><div><p class="eyebrow">Faculty records</p><h1>Add faculty</h1><p class="subtitle">Enter the faculty member's details to create a new record.</p></div></div>
+        <div id="notice" class="notice" role="status" aria-live="polite"></div>
+        <section class="panel form-panel">
+          <h2 class="form-section-title">Faculty information</h2>
+          <p class="form-section-copy">Fields marked with <span class="required-mark">*</span> are required.</p>
+          <form id="recordForm">
+            <div class="form-grid">
+              <label class="field"><span class="field-label">Employee ID <span class="required-mark">*</span></span><input class="field-input" name="employeeId" required maxlength="50" autocomplete="off"></label>
+              <label class="field"><span class="field-label">Full name <span class="required-mark">*</span></span><input class="field-input" name="name" required maxlength="120" autocomplete="name"></label>
+              <label class="field"><span class="field-label">Email address <span class="required-mark">*</span></span><input class="field-input" type="email" name="email" required maxlength="254" autocomplete="email"></label>
+              <label class="field"><span class="field-label">Department <span class="required-mark">*</span></span><input class="field-input" name="department" required maxlength="120"></label>
+              <label class="field field-full"><span class="field-label">Designation <span class="required-mark">*</span></span><input class="field-input" name="designation" required maxlength="120"></label>
+              <label class="field field-full"><span class="field-label">Phone</span><input class="field-input" type="tel" name="phone" maxlength="30" autocomplete="tel"><span class="field-hint">Optional</span></label>
+              <label class="field field-full"><span class="field-label">Courses taught</span><select class="field-input" name="courses" multiple size="4" aria-label="Courses taught"></select><span class="field-hint">Optional. Select multiple courses with Ctrl (Windows) or Command (Mac). <a href="add-course.html">Add a course</a> if it's not listed.</span></label>
+            </div>
+            <div class="form-actions"><a class="button button-secondary" href="faculty.html">Cancel</a><button class="button" type="submit">Add faculty</button></div>
+          </form>
+        </section>
+      </main>
+    </div>
+  </div>
+</body>
+</html>

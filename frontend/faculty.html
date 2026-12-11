@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Faculty | College Admin</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body data-page="faculty">
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand" href="students.html"><span class="brand-mark">C</span> Campus Admin</a>
+      <p class="nav-label">Directory</p>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a class="nav-link" href="students.html"><span class="nav-icon">▦</span>All students</a>
+        <a class="nav-link" aria-current="page" href="faculty.html"><span class="nav-icon">♙</span>All faculty</a>
+        <a class="nav-link" href="add-student.html"><span class="nav-icon">＋</span>Add student</a>
+        <a class="nav-link" href="add-faculty.html"><span class="nav-icon">＋</span>Add faculty</a>
+        <a class="nav-link" href="courses.html"><span class="nav-icon">▤</span>Courses</a>
+        <a class="nav-link" href="add-course.html"><span class="nav-icon">＋</span>Add course</a>
+      </nav>
+      <div class="sidebar-note"><strong>College administration</strong>Manage student and faculty records from one place.</div>
+    </aside>
+    <div class="main-area">
+      <header class="topbar"><div class="breadcrumb">Directory <span aria-hidden="true">/</span> <strong>Faculty</strong></div><div class="profile"><span class="profile-avatar">CA</span><span>Administrator</span></div></header>
+      <main class="content">
+        <div class="page-heading">
+          <div><p class="eyebrow">People directory</p><h1>Faculty</h1><p class="subtitle">View and manage faculty records across your college.</p></div>
+          <a class="button" href="add-faculty.html"><span aria-hidden="true">＋</span> Add faculty</a>
+        </div>
+        <div id="notice" class="notice" role="status" aria-live="polite"></div>
+        <section class="panel" aria-labelledby="faculty-list-heading">
+          <div class="panel-toolbar">
+            <div><h2 class="panel-title" id="faculty-list-heading">All faculty</h2><p class="panel-meta" id="recordCount">Loading faculty...</p></div>
+            <div class="toolbar-controls">
+              <label class="search-wrap"><input class="search-input" id="searchInput" type="search" placeholder="Search faculty or course..." aria-label="Search faculty or course"></label>
+              <select class="search-input course-filter" id="courseFilter" aria-label="Filter faculty by course"><option value="">All courses</option></select>
+            </div>
+          </div>
+          <div class="table-scroll">
+            <table>
+              <thead><tr><th>Employee ID</th><th>Name</th><th>Email</th><th>Department</th><th>Designation</th><th>Phone</th><th>Courses</th><th>Actions</th></tr></thead>
+              <tbody id="recordsTableBody"><tr><td class="table-empty" colspan="8">Loading faculty records...</td></tr></tbody>
+            </table>
+          </div>
+        </section>
+      </main>
+    </div>
+  </div>
+</body>
+</html>
